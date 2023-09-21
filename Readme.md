@@ -1,1 +1,1 @@
-Welcome to the 301COS wiki!
+Information about how to run the program etc
